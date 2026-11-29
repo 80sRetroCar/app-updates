@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T13:50:16Z",
+  "generated": "2026-11-29T23:40:07Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -160,20 +160,20 @@
     "retro-locker": {
       "name": "FileFetcher",
       "android": {
-        "version": "1.5.16",
+        "version": "1.5.17",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=android",
-        "updated": "2026-11-27T03:18:58Z",
-        "filename": "FileFetcher-v1.5.16.apk",
-        "size": 3955885,
+        "updated": "2026-11-29T22:51:24Z",
+        "filename": "FileFetcher-v1.5.17.apk",
+        "size": 3962233,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.38",
+        "version": "1.0.42",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=windows",
-        "updated": "2026-11-27T13:19:18Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.38.exe",
-        "size": 736021,
+        "updated": "2026-11-29T22:47:44Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.42.exe",
+        "size": 725566,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -181,20 +181,20 @@
     "retrolocker": {
       "name": "FileFetcher",
       "android": {
-        "version": "1.5.16",
+        "version": "1.5.17",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=android",
-        "updated": "2026-11-27T03:18:58Z",
-        "filename": "FileFetcher-v1.5.16.apk",
-        "size": 3955885,
+        "updated": "2026-11-29T22:51:24Z",
+        "filename": "FileFetcher-v1.5.17.apk",
+        "size": 3962233,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.38",
+        "version": "1.0.42",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=windows",
-        "updated": "2026-11-27T13:19:18Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.38.exe",
-        "size": 736021,
+        "updated": "2026-11-29T22:47:44Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.42.exe",
+        "size": 725566,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -202,9 +202,9 @@
     "retrolauncher": {
       "name": "RetroLauncher",
       "windows": {
-        "version": "2026.11.13",
+        "version": "2026.11.29",
         "url": "https://80sretrocar.com/download.html?app=retrolauncher&kind=windows",
-        "updated": "2026-11-13T04:15:59Z",
+        "updated": "2026-11-29T22:49:57Z",
         "filename": "RetroLauncher.exe",
         "size": 485444,
         "version_source": "modified",
