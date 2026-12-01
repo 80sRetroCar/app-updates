@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T23:40:07Z",
+  "generated": "2026-12-01T05:41:24Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -160,11 +160,11 @@
     "retro-locker": {
       "name": "FileFetcher",
       "android": {
-        "version": "1.5.17",
+        "version": "1.5.18",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=android",
-        "updated": "2026-11-29T22:51:24Z",
-        "filename": "FileFetcher-v1.5.17.apk",
-        "size": 3962233,
+        "updated": "2026-11-30T17:20:10Z",
+        "filename": "FileFetcher-v1.5.18.apk",
+        "size": 3969825,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
@@ -181,11 +181,11 @@
     "retrolocker": {
       "name": "FileFetcher",
       "android": {
-        "version": "1.5.17",
+        "version": "1.5.18",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=android",
-        "updated": "2026-11-29T22:51:24Z",
-        "filename": "FileFetcher-v1.5.17.apk",
-        "size": 3962233,
+        "updated": "2026-11-30T17:20:10Z",
+        "filename": "FileFetcher-v1.5.18.apk",
+        "size": 3969825,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
