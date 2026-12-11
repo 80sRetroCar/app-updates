@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T04:13:27Z",
+  "generated": "2026-12-11T21:15:06Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -91,11 +91,11 @@
     "retroride": {
       "name": "MileMeter",
       "android": {
-        "version": "1.1.5",
+        "version": "1.1.6",
         "url": "https://80sretrocar.com/download.html?app=retroride&kind=android",
-        "updated": "2026-12-06T01:16:42Z",
-        "filename": "MileMeter-v1.1.5.apk",
-        "size": 757801,
+        "updated": "2026-12-11T21:07:01Z",
+        "filename": "MileMeter-v1.1.6.apk",
+        "size": 762321,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
