@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-11T21:15:06Z",
+  "generated": "2026-12-12T11:22:11Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
       "android": {
-        "version": "2.6.18",
+        "version": "2.6.20",
         "url": "https://80sretrocar.com/download.html?app=valiant-arcade&kind=android",
-        "updated": "2026-11-13T00:53:56Z",
-        "filename": "ValiantArcade-v2.6.18.apk",
-        "size": 18623041,
+        "updated": "2026-12-11T23:30:08Z",
+        "filename": "Valiant Arcade V2.6.20.apk",
+        "size": 18626581,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -37,20 +37,20 @@
     "retrodrop": {
       "name": "SmartShare",
       "android": {
-        "version": "1.4.3-build10",
+        "version": "1.5.0-build11",
         "url": "https://80sretrocar.com/download.html?app=retrodrop&kind=android",
-        "updated": "2026-12-04T01:56:28Z",
-        "filename": "SmartShare-v1.4.3-build10.apk",
-        "size": 85517,
+        "updated": "2026-12-12T00:05:44Z",
+        "filename": "SmartShare-v1.5.0-build11.apk",
+        "size": 89140,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.3.0",
+        "version": "1.2.1",
         "url": "https://80sretrocar.com/download.html?app=retrodrop&kind=windows",
-        "updated": "2026-11-21T13:46:07Z",
-        "filename": "SmartShare-Windows-v1.3.0.exe",
-        "size": 312320,
+        "updated": "2026-11-13T03:33:56Z",
+        "filename": "RetroDrop-Windows-v1.2.1.exe",
+        "size": 305664,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -202,11 +202,11 @@
     "retrolauncher": {
       "name": "RetroLauncher",
       "windows": {
-        "version": "2026.11.29",
+        "version": "2026.12.11",
         "url": "https://80sretrocar.com/download.html?app=retrolauncher&kind=windows",
-        "updated": "2026-11-29T22:49:57Z",
+        "updated": "2026-12-11T22:15:47Z",
         "filename": "RetroLauncher.exe",
-        "size": 485444,
+        "size": 540740,
         "version_source": "modified",
         "url_source": "site_resolver"
       }
