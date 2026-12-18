@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T11:22:11Z",
+  "generated": "2026-12-18T04:26:11Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -25,11 +25,11 @@
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "3.1.9",
+        "version": "3.1.10",
         "url": "https://80sretrocar.com/download.html?app=retro-notes&kind=windows",
-        "updated": "2026-11-27T03:28:05Z",
-        "filename": "StickySync-Windows-v3.1.9-Setup.exe",
-        "size": 4561131,
+        "updated": "2026-12-18T00:53:18Z",
+        "filename": "StickySync-Windows-v3.1.10-Setup.exe",
+        "size": 4562068,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -169,11 +169,11 @@
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.48",
+        "version": "1.0.49",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=windows",
-        "updated": "2026-12-11T01:18:40Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.48.exe",
-        "size": 744299,
+        "updated": "2026-12-18T02:07:38Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.49.exe",
+        "size": 745406,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -190,11 +190,11 @@
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.48",
+        "version": "1.0.49",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=windows",
-        "updated": "2026-12-11T01:18:40Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.48.exe",
-        "size": 744299,
+        "updated": "2026-12-18T02:07:38Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.49.exe",
+        "size": 745406,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
