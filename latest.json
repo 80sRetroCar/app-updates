@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T04:26:11Z",
+  "generated": "2026-12-18T20:57:35Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -58,11 +58,11 @@
     "retrolevel": {
       "name": "AudioAnchor",
       "android": {
-        "version": "1.2.0",
+        "version": "1.2.2",
         "url": "https://80sretrocar.com/download.html?app=retrolevel&kind=android",
-        "updated": "2026-11-21T13:38:33Z",
-        "filename": "AudioAnchor-v1.2.0.apk",
-        "size": 540093,
+        "updated": "2026-12-18T18:35:51Z",
+        "filename": "AudioAnchor-v1.2.2.apk",
+        "size": 541997,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
