@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T16:18:56Z",
+  "generated": "2026-12-26T08:18:06Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -16,20 +16,20 @@
     "retro-notes": {
       "name": "StickySync",
       "android": {
-        "version": "2.4.11",
+        "version": "2.4.13",
         "url": "https://80sretrocar.com/download.html?app=retro-notes&kind=android",
-        "updated": "2026-12-08T22:30:03Z",
-        "filename": "StickySync-v2.4.11.apk",
-        "size": 219195,
+        "updated": "2026-12-26T03:43:49Z",
+        "filename": "StickySync-v2.4.13.apk",
+        "size": 223595,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "3.1.13",
+        "version": "3.1.14",
         "url": "https://80sretrocar.com/download.html?app=retro-notes&kind=windows",
-        "updated": "2026-12-25T14:00:05Z",
-        "filename": "StickySync-Windows-v3.1.13-Setup.exe",
-        "size": 4575843,
+        "updated": "2026-12-26T03:43:53Z",
+        "filename": "StickySync-Windows-v3.1.14-Setup.exe",
+        "size": 4575909,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -70,26 +70,26 @@
     "retro-grid": {
       "name": "SheetScribe",
       "android": {
-        "version": "2.7.1",
+        "version": "2.7.2",
         "url": "https://80sretrocar.com/download.html?app=retro-grid&kind=android",
-        "updated": "2026-12-24T01:36:00Z",
-        "filename": "SheetScribe-2.7.1.apk",
-        "size": 5588870,
+        "updated": "2026-12-26T03:48:00Z",
+        "filename": "SheetScribe-2.7.2.apk",
+        "size": 5589331,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "2.7.1",
+        "version": "2.7.2",
         "url": "https://80sretrocar.com/download.html?app=retro-grid&kind=windows",
-        "updated": "2026-12-24T01:36:31Z",
-        "filename": "SheetScribe-Setup-2.7.1.exe",
-        "size": 76728036,
+        "updated": "2026-12-26T03:48:40Z",
+        "filename": "SheetScribe-Setup-2.7.2.exe",
+        "size": 76728168,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
     },
     "retroride": {
-      "name": "MileMeter",
+      "name": "RetroRide",
       "android": {
         "version": "1.1.11",
         "url": "https://80sretrocar.com/download.html?app=retroride&kind=android",
