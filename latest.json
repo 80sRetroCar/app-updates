@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T08:18:06Z",
+  "generated": "2026-12-26T23:26:13Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -162,18 +162,18 @@
       "android": {
         "version": "1.5.19",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=android",
-        "updated": "2026-12-11T01:18:36Z",
+        "updated": "2026-12-26T23:22:58Z",
         "filename": "FileFetcher-v1.5.19.apk",
         "size": 3976909,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.53",
+        "version": "1.0.61",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=windows",
-        "updated": "2026-12-25T15:18:37Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.53.exe",
-        "size": 755260,
+        "updated": "2026-12-26T23:24:29Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.61.exe",
+        "size": null,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -183,18 +183,18 @@
       "android": {
         "version": "1.5.19",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=android",
-        "updated": "2026-12-11T01:18:36Z",
+        "updated": "2026-12-26T23:22:58Z",
         "filename": "FileFetcher-v1.5.19.apk",
         "size": 3976909,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.53",
+        "version": "1.0.61",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=windows",
-        "updated": "2026-12-25T15:18:37Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.53.exe",
-        "size": 755260,
+        "updated": "2026-12-26T23:24:29Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.61.exe",
+        "size": null,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
