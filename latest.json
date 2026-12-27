@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:45:16Z",
+  "generated": "2026-12-27T16:50:02Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -160,20 +160,20 @@
     "retro-locker": {
       "name": "FileFetcher",
       "android": {
-        "version": "1.5.19",
+        "version": "1.5.20",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=android",
-        "updated": "2026-12-26T23:22:58Z",
-        "filename": "FileFetcher-v1.5.19.apk",
-        "size": 3976909,
+        "updated": "2026-12-27T16:35:07Z",
+        "filename": "FileFetcher-v1.5.20.apk",
+        "size": 3985393,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.62",
+        "version": "1.0.63",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=windows",
-        "updated": "2026-12-27T00:37:02Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.62.exe",
-        "size": 779459,
+        "updated": "2026-12-27T16:29:40Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.63.exe",
+        "size": 780859,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -181,20 +181,20 @@
     "retrolocker": {
       "name": "FileFetcher",
       "android": {
-        "version": "1.5.19",
+        "version": "1.5.20",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=android",
-        "updated": "2026-12-26T23:22:58Z",
-        "filename": "FileFetcher-v1.5.19.apk",
-        "size": 3976909,
+        "updated": "2026-12-27T16:35:07Z",
+        "filename": "FileFetcher-v1.5.20.apk",
+        "size": 3985393,
         "version_source": "filename",
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.62",
+        "version": "1.0.63",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=windows",
-        "updated": "2026-12-27T00:37:02Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.62.exe",
-        "size": 779459,
+        "updated": "2026-12-27T16:29:40Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.63.exe",
+        "size": 780859,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
