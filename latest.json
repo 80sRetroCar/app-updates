@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T23:26:13Z",
+  "generated": "2026-12-27T02:45:16Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -169,11 +169,11 @@
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.61",
+        "version": "1.0.62",
         "url": "https://80sretrocar.com/download.html?app=retro-locker&kind=windows",
-        "updated": "2026-12-26T23:24:29Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.61.exe",
-        "size": null,
+        "updated": "2026-12-27T00:37:02Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.62.exe",
+        "size": 779459,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
@@ -190,11 +190,11 @@
         "url_source": "site_resolver"
       },
       "windows": {
-        "version": "1.0.61",
+        "version": "1.0.62",
         "url": "https://80sretrocar.com/download.html?app=retrolocker&kind=windows",
-        "updated": "2026-12-26T23:24:29Z",
-        "filename": "FileFetcher-Windows-Setup-v1.0.61.exe",
-        "size": null,
+        "updated": "2026-12-27T00:37:02Z",
+        "filename": "FileFetcher-Windows-Setup-v1.0.62.exe",
+        "size": 779459,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
