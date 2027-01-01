@@ -189,6 +189,11 @@ def build_app(
         if incoming:
             entry = platform_entry(incoming, app_id, kind, download_tmpl, prev_plat)
             if entry:
+                # Preserve manually maintained Google Play settings.
+                if prev_plat:
+                    for flag in ("play_live", "play_same_key"):
+                        if flag in prev_plat and flag not in entry:
+                            entry[flag] = prev_plat[flag]
                 result[kind] = entry
                 continue
         if prev_plat:
@@ -196,6 +201,12 @@ def build_app(
             # Keep the last known entry so a temporary empty folder does not
             # make in-app update checks forget the version.
             result[kind] = prev_plat
+
+    # Google Play settings are maintained in the feed, not by the website manifest.
+    if prev_app:
+        for flag in ("play_live", "play_same_key"):
+            if flag in prev_app:
+                result[flag] = prev_app[flag]
 
     if not has_platforms(result):
         if has_platforms(prev_app):
