@@ -139,6 +139,17 @@
         "*.apk"
       ],
       "page": "https://80sretrocar.com/Software/Fun-Chat/fun-chat.html"
+    },
+    {
+      "id": "spincam",
+      "name": "SpinCam",
+      "folders": [
+        "Software/SpinCam"
+      ],
+      "file_patterns": [
+        "*.apk"
+      ],
+      "page": "https://80sretrocar.com/Software/SpinCam/spincam.html"
     }
   ]
 }
