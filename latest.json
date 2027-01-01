@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T21:06:21Z",
+  "generated": "2027-01-01T21:56:26Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -240,11 +240,11 @@
     "spincam": {
       "name": "SpinCam",
       "android": {
-        "version": "1.5.0",
+        "version": "1.5.1",
         "url": "https://80sretrocar.com/download.html?app=spincam&kind=android",
-        "updated": "2027-01-01T20:06:03Z",
-        "filename": "SpinCam-v1.5.0.apk",
-        "size": 2578132,
+        "updated": "2027-01-01T21:50:06Z",
+        "filename": "SpinCam-v1.5.1.apk",
+        "size": 2611575,
         "version_source": "filename",
         "url_source": "site_resolver"
       }
