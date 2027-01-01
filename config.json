@@ -117,6 +117,17 @@
         "Software/RetroLauncher"
       ],
       "page": "https://80sretrocar.com/Software/RetroLauncher/retrolauncher.html"
+    },
+    {
+      "id": "pebblepower",
+      "name": "PebblePower",
+      "folders": [
+        "Software/PebblePower"
+      ],
+      "file_patterns": [
+        "*.apk"
+      ],
+      "page": "https://80sretrocar.com/Software/PebblePower/pebblepower.html"
     }
   ]
 }

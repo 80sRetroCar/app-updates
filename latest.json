@@ -210,6 +210,19 @@
         "version_source": "modified",
         "url_source": "site_resolver"
       }
+    },
+    "pebblepower": {
+      "name": "PebblePower",
+      "play_same_key": true,
+      "android": {
+        "version": "1.2.0",
+        "url": "https://80sretrocar.com/download.html?app=pebblepower&kind=android",
+        "updated": "2027-01-01T15:28:37Z",
+        "filename": "PebblePower-v1.2.0.apk",
+        "size": 1542018,
+        "version_source": "filename",
+        "url_source": "site_resolver"
+      }
     }
   }
 }
