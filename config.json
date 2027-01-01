@@ -150,6 +150,32 @@
         "*.apk"
       ],
       "page": "https://80sretrocar.com/Software/SpinCam/spincam.html"
+    },
+    {
+      "id": "chameleon",
+      "name": "Chameleon",
+      "folders": [
+        "Software/Chameleon"
+      ],
+      "file_patterns": [
+        "*.apk"
+      ],
+      "page": "https://80sretrocar.com/Software/Chameleon/chameleon.html"
+    },
+    {
+      "id": "retro-jukebox",
+      "name": "Retro Jukebox",
+      "folders": [
+        "Software/Retro-Jukebox"
+      ],
+      "file_patterns": [
+        "*.apk"
+      ],
+      "page": "https://80sretrocar.com/Software/Retro-Jukebox/retro-jukebox.html",
+      "aliases": [
+        "retrojukebox"
+      ],
+      "note": "Retro Jukebox reads the retrojukebox alias for update checks."
     }
   ]
 }
