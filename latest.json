@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T20:50:13Z",
+  "generated": "2027-01-01T21:06:21Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -248,6 +248,43 @@
         "version_source": "filename",
         "url_source": "site_resolver"
       }
+    },
+    "chameleon": {
+      "name": "Chameleon",
+      "android": {
+        "version": "1.5.1",
+        "url": "https://80sretrocar.com/download.html?app=chameleon&kind=android",
+        "updated": "2026-12-29T17:04:18Z",
+        "filename": "Chameleon-v1.5.1.apk",
+        "size": 12252041,
+        "version_source": "filename",
+        "url_source": "site_resolver"
+      }
+    },
+    "retro-jukebox": {
+      "name": "Retro Jukebox",
+      "android": {
+        "version": "1.0.7",
+        "url": "https://80sretrocar.com/download.html?app=retro-jukebox&kind=android",
+        "updated": "2026-12-24T03:06:45Z",
+        "filename": "RetroJukebox-v1.0.7.apk",
+        "size": 8632321,
+        "version_source": "filename",
+        "url_source": "site_resolver"
+      }
+    },
+    "retrojukebox": {
+      "name": "Retro Jukebox",
+      "android": {
+        "version": "1.0.7",
+        "url": "https://80sretrocar.com/download.html?app=retro-jukebox&kind=android",
+        "updated": "2026-12-24T03:06:45Z",
+        "filename": "RetroJukebox-v1.0.7.apk",
+        "size": 8632321,
+        "version_source": "filename",
+        "url_source": "site_resolver"
+      },
+      "shared_with": "retro-jukebox"
     }
   }
 }
