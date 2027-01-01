@@ -223,6 +223,19 @@
         "version_source": "filename",
         "url_source": "site_resolver"
       }
+    },
+    "fun-chat": {
+      "name": "Fun Chat",
+      "play_same_key": false,
+      "android": {
+        "version": "1.1.23",
+        "url": "https://80sretrocar.com/download.html?app=fun-chat&kind=android",
+        "updated": "2027-01-01T15:31:41Z",
+        "filename": "FunChat-v1.1.23.apk",
+        "size": 9085141,
+        "version_source": "filename",
+        "url_source": "site_resolver"
+      }
     }
   }
 }

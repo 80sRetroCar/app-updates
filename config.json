@@ -128,6 +128,17 @@
         "*.apk"
       ],
       "page": "https://80sretrocar.com/Software/PebblePower/pebblepower.html"
+    },
+    {
+      "id": "fun-chat",
+      "name": "Fun Chat",
+      "folders": [
+        "Software/Fun-Chat"
+      ],
+      "file_patterns": [
+        "*.apk"
+      ],
+      "page": "https://80sretrocar.com/Software/Fun-Chat/fun-chat.html"
     }
   ]
 }
