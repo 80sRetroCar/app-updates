@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:55:48Z",
+  "generated": "2027-01-01T19:30:05Z",
   "apps": {
     "valiant-arcade": {
       "name": "Valiant Arcade",
@@ -213,29 +213,29 @@
     },
     "pebblepower": {
       "name": "PebblePower",
-      "play_same_key": true,
       "android": {
-        "version": "1.2.0",
+        "version": "1.2.4",
         "url": "https://80sretrocar.com/download.html?app=pebblepower&kind=android",
-        "updated": "2027-01-01T15:28:37Z",
-        "filename": "PebblePower-v1.2.0.apk",
-        "size": 1542018,
+        "updated": "2027-01-01T17:06:59Z",
+        "filename": "PebblePower-v1.2.4.apk",
+        "size": 1553241,
         "version_source": "filename",
         "url_source": "site_resolver"
-      }
+      },
+      "play_same_key": true
     },
     "fun-chat": {
       "name": "Fun Chat",
-      "play_same_key": false,
       "android": {
-        "version": "1.1.23",
+        "version": "1.1.24",
         "url": "https://80sretrocar.com/download.html?app=fun-chat&kind=android",
-        "updated": "2027-01-01T15:31:41Z",
-        "filename": "FunChat-v1.1.23.apk",
-        "size": 9085141,
+        "updated": "2027-01-01T17:23:13Z",
+        "filename": "FunChat-v1.1.24.apk",
+        "size": 9089109,
         "version_source": "filename",
         "url_source": "site_resolver"
-      }
+      },
+      "play_same_key": false
     }
   }
 }
