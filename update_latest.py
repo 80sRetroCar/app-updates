@@ -159,7 +159,9 @@ def has_platforms(entry: dict[str, Any] | None) -> bool:
 def alias_entry(entry: dict[str, Any], alias: str, app_id: str) -> dict[str, Any]:
     out = json.loads(json.dumps(entry))
     pretty = alias.replace("-", " ").title()
-    if alias == "zombie-smash":
+    if alias == "retrojukebox":
+        pretty = "Retro Jukebox"
+    elif alias == "zombie-smash":
         pretty = "Zombie Smash"
     elif alias == "neon-maze":
         pretty = "Neon Maze"
